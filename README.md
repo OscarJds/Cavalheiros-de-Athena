@@ -1,5 +1,5 @@
 # Cavalheiros-de-Athena
-Fazer missões e preservar a vida delas
+Fazer missões e preservar as vidas delas
 # Catálogo de bonecos disponíveis
 bonecos = {
     "Seiya de Pégaso": {"preço": 120.0, "estoque": 5},
